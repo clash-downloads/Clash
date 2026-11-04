@@ -18,6 +18,8 @@
 
 [代理雷达](https://github.com/guiforcores/dailileida)：每日追踪 mihomo、sing-box、Xray、V2Ray、Clash 及自研内核的代理客户端：开源项目看 GitHub Star，商店应用看美区 App Store / Google Play 评分数。
 
+[节点雷达](https://jiedianleida.com/)：下载中心配套的免费节点测速墙（V2Ray / Clash / SS / Trojan），取包装好后可先看延迟再选订阅源。
+
 本页按 **Clash下载中心** 组织：先选系统，再进对应 Releases 挑安装包；文末有 **资产命名对照**，避免下错 `x64` / `arm64` / `setup` / `portable`。日期请保持 `YYYY年M月更新` 与 `Update-YYYY.MM`，由例行任务自动改。
 
 **快速跳转**：[Windows](#windows) · [macOS](#macos) · [Linux](#linux) · [Android](#android) · [iOS](#ios) · [OpenWrt / 路由器](#openwrt--路由器) · [资产命名](#资产命名对照) · [停更备份](#停更与备份下载) · [节点](#节点与订阅入口) · [FAQ](#下载常见问题)
